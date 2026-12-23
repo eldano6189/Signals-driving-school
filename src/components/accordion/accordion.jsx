@@ -1,14 +1,12 @@
 import styles from "./accordion.module.css";
 import { useState } from "react";
-import { Header, Caption } from "../../../components/typography/typography";
+import { Header, Caption } from "../typography/typography";
 
-export default function Accordion({ data }) {
+export function Accordion({ data }) {
   const [openIndex, setOpenIndex] = useState(null);
 
   return (
-    <li className={styles.container} id={data.id}>
-      <Header>{data.title}</Header>
-
+    <div className={styles.container} id={data.id}>
       {data.questions.map((item, i) => {
         const isOpen = openIndex === i;
 
@@ -34,6 +32,6 @@ export default function Accordion({ data }) {
           </div>
         );
       })}
-    </li>
+    </div>
   );
 }

@@ -2,7 +2,8 @@ import styles from "./faq.module.css";
 import { PageHeader } from "../../components/page-header/pageHeader";
 import { Container } from "../../components/container/container";
 import { faq } from "../../data/screens/faq";
-import Accordion from "./accordion/accordion";
+import { Accordion } from "../../components/accordion/accordion";
+import { Header } from "../../components/typography/typography";
 
 export default function FAQ() {
   return (
@@ -22,11 +23,14 @@ export default function FAQ() {
           ))}
         </ul>
 
-        <ul className={styles.container__qustions}>
+        <div className={styles.container__qustions}>
           {faq.map((faq, i) => (
-            <Accordion key={i} data={faq} />
+            <div key={i}>
+              <Header>{faq.title}</Header>
+              <Accordion key={i} data={faq} />
+            </div>
           ))}
-        </ul>
+        </div>
       </Container>
     </div>
   );

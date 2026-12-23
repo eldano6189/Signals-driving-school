@@ -8,7 +8,8 @@
   --font-clr-invert-secondary: #a9afb5;
   --bkgrd-clr-main: #ffffff;
   --bkgrd-clr-secondary: #f6f6f6;
-  --bkgrd-clr-dark: linear-gradient(90deg, #1b1b1b, #333333);
+  --bkgrd-clr-dark-main: linear-gradient(90deg, #1b1b1b, #333333);
+  --bkgrd-clr-dark-secondary: linear-gradient(90deg, #e6e6e6, #eeeeee);
   --shadow-clr-main: ;
   --border-clr-main: #8e888837;
   --linear-gradient-main: ;

@@ -1,9 +1,9 @@
 .banner {
-  background: var(--bkgrd-clr-secondary);
+  background: var(--bkgrd-clr-dark-secondary);
 }
 
 .footer {
-  background: var(--bkgrd-clr-dark);
+  background: var(--bkgrd-clr-dark-main);
 }
 
 .grid,

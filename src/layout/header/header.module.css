@@ -5,14 +5,14 @@
 }
 
 .ribbon {
-  background: var(--bkgrd-clr-dark);
+  background: var(--bkgrd-clr-dark-main);
 }
 
 .ribbon__inner {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding-block: 1rem;
+  padding-block: 0.5rem;
   gap: 1rem;
 }
 

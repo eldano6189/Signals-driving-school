@@ -1,7 +1,7 @@
 import styles from "./header.module.css";
 import { NavLink, useLocation } from "react-router";
 import { routes } from "../../data/routes";
-import { Logo } from "../../assets/svg-components/logo";
+import { Logo } from "../../assets/graphics/logo";
 import { Container } from "../../components/container/container";
 import { Button } from "../../components/button/button";
 import { Caption } from "../../components/typography/typography";

@@ -7,7 +7,7 @@ import {
   Caption,
   Paragraph,
 } from "../../components/typography/typography";
-import { Logo } from "../../assets/svg-components/logo";
+import { Logo } from "../../assets/graphics/logo";
 import { NavLink } from "react-router";
 
 export function Footer() {

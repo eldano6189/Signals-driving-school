@@ -2,7 +2,7 @@ import styles from "./locations.module.css";
 import { useContext } from "react";
 import { ContextProvider } from "../../context/context";
 import { PageHeader } from "../../components/page-header/pageHeader";
-import { Stripes } from "../../assets/svg-components/stripes";
+import { Stripes } from "../../assets/graphics/stripes";
 import { Button } from "../../components/button/button";
 import { locations } from "../../data/screens/locations";
 import { Container } from "../../components/container/container";

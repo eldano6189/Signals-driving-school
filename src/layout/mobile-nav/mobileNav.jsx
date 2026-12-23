@@ -3,7 +3,7 @@ import { useContext } from "react";
 import { useLocation } from "react-router";
 import { ContextProvider } from "../../context/context";
 import { routes } from "../../data/routes";
-import { Stripes } from "../../assets/svg-components/stripes";
+import { Stripes } from "../../assets/graphics/stripes";
 import { Link } from "react-router";
 import { Button } from "../../components/button/button";
 

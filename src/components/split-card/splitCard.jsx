@@ -1,7 +1,7 @@
 import styles from "./splitCard.module.css";
 import { Container } from "../container/container";
-import { Stripes } from "../../assets/svg-components/stripes";
-import { CircleTick } from "../../assets/svg-components/circleTick";
+import { Stripes } from "../../assets/graphics/stripes";
+import { CircleTick } from "../../assets/icons/circleTick";
 import { Button } from "../button/button";
 import { Caption, Paragraph, Header } from "../typography/typography";
 

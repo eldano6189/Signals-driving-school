@@ -1,7 +1,7 @@
 import styles from "./options.module.css";
 import { useContext } from "react";
 import { ContextProvider } from "../../../context/context";
-import { Stripes } from "../../../assets/svg-components/stripes";
+import { Stripes } from "../../../assets/graphics/stripes";
 import { Container } from "../../../components/container/container";
 import { Button } from "../../../components/button/button";
 import {

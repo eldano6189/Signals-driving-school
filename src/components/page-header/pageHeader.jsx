@@ -1,7 +1,7 @@
 import styles from "./pageHeader.module.css";
 import { Hero, Paragraph, Caption } from "../typography/typography";
 import { Container } from "../container/container";
-import { Stripes } from "../../assets/svg-components/stripes";
+import { Stripes } from "../../assets/graphics/stripes";
 
 export function PageHeader({ page, title, sentence }) {
   return (

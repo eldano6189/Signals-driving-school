@@ -1,6 +1,6 @@
 import styles from "./faqCard.module.css";
 import { Container } from "../container/container";
-import { Stripes } from "../../assets/svg-components/stripes";
+import { Stripes } from "../../assets/graphics/stripes";
 import { Button } from "../button/button";
 import { Caption, Paragraph, Header } from "../typography/typography";
 import { useState } from "react";

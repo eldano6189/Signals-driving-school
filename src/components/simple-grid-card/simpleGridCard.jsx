@@ -1,6 +1,6 @@
 import styles from "./simpleGridCard.module.css";
 import { Container } from "../container/container";
-import { Stripes } from "../../assets/svg-components/stripes";
+import { Stripes } from "../../assets/graphics/stripes";
 import {
   Caption,
   Header,

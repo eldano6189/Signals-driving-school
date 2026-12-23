@@ -1,8 +1,8 @@
 import styles from "./noRoute.module.css";
 
 import { PageHeader } from "../../components/page-header/pageHeader";
-import { Stripes } from "../../assets/svg-components/stripes";
-import { NoRouteLogo } from "../../assets/svg-components/noRoutelogo";
+import { Stripes } from "../../assets/graphics/stripes";
+import { NoRouteLogo } from "../../assets/graphics/noRoutelogo";
 import { Button } from "../../components/button/button";
 import { Container } from "../../components/container/container";
 import {

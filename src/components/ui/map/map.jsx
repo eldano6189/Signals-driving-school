@@ -1,11 +1,11 @@
 import styles from "./map.module.css";
 import { useContext } from "react";
-import { ContextProvider } from "../../context/context";
+import { ContextProvider } from "../../../context/context";
 import "leaflet/dist/leaflet.css";
 
 import { MapContainer, TileLayer, CircleMarker, Popup } from "react-leaflet";
 
-import { locations } from "../../data/screens/locations";
+import { locations } from "../../../data/screens/locations";
 
 export default function Map() {
   const { selectedLocation } = useContext(ContextProvider);

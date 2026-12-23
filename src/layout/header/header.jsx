@@ -2,10 +2,10 @@ import styles from "./header.module.css";
 import { NavLink, useLocation } from "react-router";
 import { routes } from "../../data/routes";
 import { Logo } from "../../assets/graphics/logo";
-import { Container } from "../../components/container/container";
-import { Button } from "../../components/button/button";
-import { Caption } from "../../components/typography/typography";
-import { Hamburger } from "../../components/hamburger/hamburger";
+import { Container } from "../../components/layout/container/container";
+import { Button } from "../../components/ui/button/button";
+import { Caption } from "../../components/ui/typography/typography";
+import { Hamburger } from "../../components/ui/hamburger/hamburger";
 
 export function Header() {
   const { pathname } = useLocation();

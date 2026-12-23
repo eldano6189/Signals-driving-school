@@ -1,8 +1,8 @@
 import styles from "./about.module.css";
-import { PageHeader } from "../../components/page-header/pageHeader";
+import { PageHeader } from "../../components/layout/page-header/pageHeader";
 import { Team } from "./team/team";
-import { SplitCard } from "../../components/split-card/splitCard";
-import { SimpleGridCard } from "../../components/simple-grid-card/simpleGridCard";
+import { SplitCard } from "../../components/layout/split-card/splitCard";
+import { SimpleGridCard } from "../../components/layout/simple-grid-card/simpleGridCard";
 
 export default function About() {
   return (

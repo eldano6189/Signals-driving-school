@@ -1,5 +1,5 @@
 import styles from "./team.module.css";
-import { Container } from "../../../components/container/container";
+import { Container } from "../../../components/layout/container/container";
 
 export function Team() {
   return (

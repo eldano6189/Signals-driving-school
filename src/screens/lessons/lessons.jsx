@@ -1,9 +1,9 @@
 import styles from "./lessons.module.css";
 import { useContext } from "react";
 import { ContextProvider } from "../../context/context";
-import { PageHeader } from "../../components/page-header/pageHeader";
+import { PageHeader } from "../../components/layout/page-header/pageHeader";
 import { lessons } from "../../data/screens/lessons";
-import { SplitCard } from "../../components/split-card/splitCard";
+import { SplitCard } from "../../components/layout/split-card/splitCard";
 
 export default function Lessons() {
   const { setSelectedLesson } = useContext(ContextProvider);

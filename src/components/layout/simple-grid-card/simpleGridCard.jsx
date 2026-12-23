@@ -1,12 +1,12 @@
 import styles from "./simpleGridCard.module.css";
 import { Container } from "../container/container";
-import { Stripes } from "../../assets/graphics/stripes";
+import { Stripes } from "../../../assets/graphics/stripes";
 import {
   Caption,
   Header,
   Subheader,
   Paragraph,
-} from "../typography/typography";
+} from "../../ui/typography/typography";
 
 export function SimpleGridCard({ preheader, header, items }) {
   return (

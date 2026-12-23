@@ -1,6 +1,6 @@
 import styles from "./prices.module.css";
-import { PageHeader } from "../../components/page-header/pageHeader";
-import { FaqCard } from "../../components/faq-card/faqCard";
+import { PageHeader } from "../../components/layout/page-header/pageHeader";
+import { FaqCard } from "../../components/layout/faq-card/faqCard";
 import { faq } from "../../data/screens/faq";
 import { Options } from "./options/options";
 

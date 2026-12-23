@@ -1,9 +1,9 @@
 import styles from "./splitCard.module.css";
 import { Container } from "../container/container";
-import { Stripes } from "../../assets/graphics/stripes";
-import { CircleTick } from "../../assets/icons/circleTick";
-import { Button } from "../button/button";
-import { Caption, Paragraph, Header } from "../typography/typography";
+import { Stripes } from "../../../assets/graphics/stripes";
+import { CircleTick } from "../../../assets/icons/circleTick";
+import { Button } from "../../ui/button/button";
+import { Caption, Paragraph, Header } from "../../ui/typography/typography";
 
 export function SplitCard({
   fill = "var(--bkgrd-clr-main)",

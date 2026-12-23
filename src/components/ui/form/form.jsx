@@ -1,8 +1,8 @@
 import styles from "./form.module.css";
 import { useContext } from "react";
-import { ContextProvider } from "../../context/context";
-import { locations } from "../../data/screens/locations";
-import { lessons } from "../../data/screens/lessons";
+import { ContextProvider } from "../../../context/context";
+import { locations } from "../../../data/screens/locations";
+import { lessons } from "../../../data/screens/lessons";
 import { Caption, Subheader } from "../typography/typography";
 import { Button } from "../button/button";
 

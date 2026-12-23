@@ -5,7 +5,7 @@ import { ContextProvider } from "../../context/context";
 import { routes } from "../../data/routes";
 import { Stripes } from "../../assets/graphics/stripes";
 import { Link } from "react-router";
-import { Button } from "../../components/button/button";
+import { Button } from "../../components/ui/button/button";
 
 export function MobileNav() {
   const { navOpen, setNavOpen } = useContext(ContextProvider);

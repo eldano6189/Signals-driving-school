@@ -1,12 +1,12 @@
 import styles from "./footer.module.css";
 import { routes } from "../../data/routes";
-import { Container } from "../../components/container/container";
-import { Button } from "../../components/button/button";
+import { Container } from "../../components/layout/container/container";
+import { Button } from "../../components/ui/button/button";
 import {
   Header,
   Caption,
   Paragraph,
-} from "../../components/typography/typography";
+} from "../../components/ui/typography/typography";
 import { Logo } from "../../assets/graphics/logo";
 import { NavLink } from "react-router";
 

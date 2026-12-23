@@ -2,14 +2,14 @@ import styles from "./options.module.css";
 import { useContext } from "react";
 import { ContextProvider } from "../../../context/context";
 import { Stripes } from "../../../assets/graphics/stripes";
-import { Container } from "../../../components/container/container";
-import { Button } from "../../../components/button/button";
+import { Container } from "../../../components/layout/container/container";
+import { Button } from "../../../components/ui/button/button";
 import {
   Caption,
   Header,
   Paragraph,
   Subheader,
-} from "../../../components/typography/typography";
+} from "../../../components/ui/typography/typography";
 
 export function Options() {
   const { setSelectedLesson } = useContext(ContextProvider);

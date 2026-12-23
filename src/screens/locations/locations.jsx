@@ -1,17 +1,17 @@
 import styles from "./locations.module.css";
 import { useContext } from "react";
 import { ContextProvider } from "../../context/context";
-import { PageHeader } from "../../components/page-header/pageHeader";
+import { PageHeader } from "../../components/layout/page-header/pageHeader";
 import { Stripes } from "../../assets/graphics/stripes";
-import { Button } from "../../components/button/button";
+import { Button } from "../../components/ui/button/button";
 import { locations } from "../../data/screens/locations";
-import { Container } from "../../components/container/container";
+import { Container } from "../../components/layout/container/container";
 import {
   Header,
   Paragraph,
   Caption,
-} from "../../components/typography/typography";
-import Map from "../../components/map/map";
+} from "../../components/ui/typography/typography";
+import Map from "../../components/ui/map/map";
 
 export default function Locations() {
   const { selectedLocation, setSelectedLocation } = useContext(ContextProvider);

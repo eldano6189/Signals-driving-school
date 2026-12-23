@@ -1,6 +1,6 @@
 import styles from "./accordion.module.css";
 import { useState } from "react";
-import { Header, Caption } from "../typography/typography";
+import { Caption } from "../typography/typography";
 
 export function Accordion({ data }) {
   const [openIndex, setOpenIndex] = useState(null);

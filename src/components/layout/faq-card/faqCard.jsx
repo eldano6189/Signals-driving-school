@@ -1,10 +1,10 @@
 import styles from "./faqCard.module.css";
 import { Container } from "../container/container";
-import { Stripes } from "../../assets/graphics/stripes";
-import { Button } from "../button/button";
-import { Caption, Paragraph, Header } from "../typography/typography";
+import { Stripes } from "../../../assets/graphics/stripes";
+import { Button } from "../../ui/button/button";
+import { Caption, Paragraph, Header } from "../../ui/typography/typography";
 import { useState } from "react";
-import { Accordion } from "../accordion/accordion";
+import { Accordion } from "../../ui/accordion/accordion";
 
 export function FaqCard({
   fill = "var(--bkgrd-clr-secondary)",

@@ -1,6 +1,6 @@
 import styles from "./hamburger.module.css";
 import { useContext } from "react";
-import { ContextProvider } from "../../context/context";
+import { ContextProvider } from "../../../context/context";
 
 export function Hamburger() {
   const { navOpen, setNavOpen } = useContext(ContextProvider);

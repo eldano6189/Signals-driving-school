@@ -1,7 +1,7 @@
 import styles from "./home.module.css";
-import { SplitCard } from "../../components/split-card/splitCard";
-import { SimpleGridCard } from "../../components/simple-grid-card/simpleGridCard";
-import { FaqCard } from "../../components/faq-card/faqCard";
+import { SplitCard } from "../../components/layout/split-card/splitCard";
+import { SimpleGridCard } from "../../components/layout/simple-grid-card/simpleGridCard";
+import { FaqCard } from "../../components/layout/faq-card/faqCard";
 import { faq } from "../../data/screens/faq";
 
 export default function Home() {

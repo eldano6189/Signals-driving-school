@@ -1,15 +1,15 @@
 import styles from "./noRoute.module.css";
 
-import { PageHeader } from "../../components/page-header/pageHeader";
+import { PageHeader } from "../../components/layout/page-header/pageHeader";
 import { Stripes } from "../../assets/graphics/stripes";
 import { NoRouteLogo } from "../../assets/graphics/noRoutelogo";
-import { Button } from "../../components/button/button";
-import { Container } from "../../components/container/container";
+import { Button } from "../../components/ui/button/button";
+import { Container } from "../../components/layout/container/container";
 import {
   Header,
   Caption,
   Paragraph,
-} from "../../components/typography/typography";
+} from "../../components/ui/typography/typography";
 
 export function NoRoute() {
   return (

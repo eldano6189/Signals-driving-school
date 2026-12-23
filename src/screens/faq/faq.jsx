@@ -1,9 +1,9 @@
 import styles from "./faq.module.css";
-import { PageHeader } from "../../components/page-header/pageHeader";
-import { Container } from "../../components/container/container";
+import { PageHeader } from "../../components/layout/page-header/pageHeader";
+import { Container } from "../../components/layout/container/container";
 import { faq } from "../../data/screens/faq";
-import { Accordion } from "../../components/accordion/accordion";
-import { Header } from "../../components/typography/typography";
+import { Accordion } from "../../components/ui/accordion/accordion";
+import { Header } from "../../components/ui/typography/typography";
 
 export default function FAQ() {
   return (

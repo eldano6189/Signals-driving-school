@@ -1,7 +1,7 @@
 import styles from "./contact.module.css";
-import { PageHeader } from "../../components/page-header/pageHeader";
-import { SplitCard } from "../../components/split-card/splitCard";
-import { Form } from "../../components/form/form";
+import { PageHeader } from "../../components/layout/page-header/pageHeader";
+import { SplitCard } from "../../components/layout/split-card/splitCard";
+import { Form } from "../../components/ui/form/form";
 
 export default function Contact() {
   return (

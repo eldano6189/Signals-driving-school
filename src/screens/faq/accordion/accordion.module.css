@@ -1,0 +1,77 @@
+.container {
+  padding-bottom: 2rem;
+  scroll-margin-top: 6rem;
+}
+
+.container .accordion {
+  display: flex;
+  flex-direction: column;
+}
+
+.accordion button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+  gap: 0.5rem;
+  cursor: pointer;
+  outline: none;
+  border: none;
+  background: var(--bkgrd-clr-main);
+  border-top: 1px solid var(--border-clr-main);
+}
+
+.accordion button p {
+  text-align: left;
+  text-wrap: balance;
+  font-weight: var(--font-weight-semibold);
+}
+
+.chevron {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 0.5rem;
+  aspect-ratio: 1;
+}
+
+.chevron__inner {
+  width: 100%;
+  height: 2px;
+  background-color: var(--font-clr-main);
+}
+
+.chevron__inner::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background-color: var(--font-clr-main);
+  inset: 0;
+  margin: auto;
+  transform: rotate(90deg);
+  transition: all 0.3s ease;
+}
+
+.chevron__active.chevron__inner::after {
+  transform: rotate(0deg);
+  opacity: 0;
+}
+
+.tray {
+  opacity: 0;
+  transform: translateY(-0.25rem);
+  animation: fade-in 0.3s ease forwards;
+}
+
+.tray > p {
+  padding-bottom: 0.5rem;
+  color: var(--font-clr-secondary);
+}
+
+@keyframes fade-in {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,10 @@
+.map {
+  width: 100%;
+  height: clamp(20rem, 40vw, 35rem);
+  border-radius: 1rem;
+  z-index: 0;
+}
+
+.map :global(.leaflet-tile-pane) {
+  filter: grayscale(100%);
+}

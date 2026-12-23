@@ -1,0 +1,8 @@
+.layout {
+  overflow-x: clip;
+}
+
+.main {
+  position: relative;
+  isolation: isolate;
+}

@@ -1,0 +1,23 @@
+.inner {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.container__quicklinks {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-bottom: 1rem;
+}
+
+.container__quicklinks li {
+  display: flex;
+  background: var(--bkgrd-clr-secondary);
+  border-left: 2px solid var(--brand-clr-secondary);
+}
+
+.container__quicklinks li a {
+  flex: 1;
+  padding: 1rem;
+}

@@ -1,0 +1,33 @@
+import styles from "./faq.module.css";
+import { PageHeader } from "../../components/page-header/pageHeader";
+import { Container } from "../../components/container/container";
+import { faq } from "../../data/screens/faq";
+import Accordion from "./accordion/accordion";
+
+export default function FAQ() {
+  return (
+    <div className={styles.container}>
+      <PageHeader
+        page="Frequently asked questions"
+        title="Your questions, answered."
+        sentence="Everything you need to know about getting started, lessons, payments, and practical driving tests."
+      />
+
+      <Container className={styles.inner}>
+        <ul className={styles.container__quicklinks}>
+          {faq.map((title, i) => (
+            <li key={i}>
+              <a href={`#${title.id}`}>{title.title}</a>
+            </li>
+          ))}
+        </ul>
+
+        <ul className={styles.container__qustions}>
+          {faq.map((faq, i) => (
+            <Accordion key={i} data={faq} />
+          ))}
+        </ul>
+      </Container>
+    </div>
+  );
+}

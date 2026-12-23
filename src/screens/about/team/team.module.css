@@ -1,0 +1,7 @@
+.container {
+  background: var(--bkgrd-clr-main);
+}
+
+.inner {
+  padding-block: 2rem;
+}

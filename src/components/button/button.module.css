@@ -1,0 +1,59 @@
+.button {
+  --skew: 0.85em;
+  --gap: 0.3em;
+  --arrow-width: 2em;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  isolation: isolate;
+
+  font-size: var(--font-size-caption);
+  line-height: var(--line-height-caption);
+  font-weight: var(--font-weight-bold);
+  color: var(--font-clr-main);
+
+  border: none;
+  background: none;
+  padding: 0.75em 1.5em;
+  margin-right: calc(var(--arrow-width) + var(--gap));
+  cursor: pointer;
+}
+
+.button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--brand-clr-secondary);
+  z-index: -1;
+
+  clip-path: polygon(
+    var(--skew) 0,
+    100% 0,
+    calc(100% - var(--skew)) 100%,
+    0 100%
+  );
+}
+
+.button::after {
+  content: "»";
+  position: absolute;
+  top: 0;
+  left: calc(100% + var(--gap) - var(--skew));
+  width: calc(var(--arrow-width) + var(--skew));
+  height: 100%;
+
+  display: grid;
+  place-items: center;
+
+  background: var(--brand-clr-main);
+  color: var(--font-clr-invert-main);
+
+  clip-path: polygon(
+    var(--skew) 0,
+    100% 0,
+    calc(100% - var(--skew)) 100%,
+    0 100%
+  );
+}

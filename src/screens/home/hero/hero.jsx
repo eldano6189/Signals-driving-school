@@ -33,7 +33,16 @@ export function HeroSection() {
           </div>
         </div>
         <div className={styles.container__img}>
-          <img src="/images/hero_desktop.png" alt="Both instructor cars" />
+          <picture>
+            <source
+              media="(max-width: 768px)"
+              srcSet="/images/hero-mobile.png"
+            />
+            <img
+              src="/images/hero_desktop.png"
+              alt="Signals driving school cars"
+            />
+          </picture>
         </div>
       </Container>
     </section>

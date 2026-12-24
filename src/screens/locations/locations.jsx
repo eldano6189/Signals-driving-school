@@ -53,7 +53,7 @@ export default function Locations() {
           <div className={styles.link}>
             <Caption>Choose location</Caption>
             <Caption>Select an area above to get started.</Caption>
-            <Button to="/contact">Make an enquiry</Button>
+            <Button to="/contact">Enquire for {selectedLocation}</Button>
           </div>
         </div>
 

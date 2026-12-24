@@ -23,7 +23,7 @@ export default function Contact() {
           "Block bookings and eligible blue light discouts",
           "Lessons across Sunderland and surrounding areas",
         ]}
-        btnLabel={"Read our FAQ?"}
+        btnLabel={"Read our FAQs"}
         btnProps={{
           to: "/faq",
         }}

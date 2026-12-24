@@ -13,7 +13,7 @@ export const lessons = [
       "Preparation for your practical test",
     ],
     buttonLabel: "Enquire about manual lessons",
-    img: "/images/manualImg.png",
+    img: "/images/manualImg.webp",
   },
   {
     preHeader: "90 min standard lessons",
@@ -29,7 +29,7 @@ export const lessons = [
       "Confidence on everyday journeys",
     ],
     buttonLabel: "Enquire about automatic lessons",
-    img: "/images/autoImg.png",
+    img: "/images/autoImg.webp",
   },
   {
     preHeader: "focused tuition",
@@ -45,6 +45,6 @@ export const lessons = [
       "Individual plan agreed with your instructor",
     ],
     buttonLabel: "Enquire about intensive lessons",
-    img: "/images/intensiveImg.png",
+    img: "/images/intensiveImg.webp",
   },
 ];

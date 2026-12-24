@@ -24,8 +24,8 @@ export default function Home() {
         btnLabel={"Get to know us"}
         btnProps={{ to: "/about" }}
         imgProps={{
-          src: "/images/supportImg.png",
-          alt: "Driving support image",
+          src: "/images/supportImg.webp",
+          alt: "Driving instructor reviewing a lesson plan with a learner beside a blue Vauxhall Corsa",
         }}
       />
 

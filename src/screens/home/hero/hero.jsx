@@ -16,14 +16,14 @@ export function HeroSection() {
           <div className={styles.header}>
             <div className={styles.title}>
               <Stripes />
-              <Caption>Learn with signals</Caption>
+              <Caption>Driving lessons in Sunderland</Caption>
             </div>
             <Hero>Your road. Your future.</Hero>
             <div className={styles.para}>
               <Paragraph>
-                Manual and automatic driving lessons with a friendly, family-run
-                driving school. Learn at your own pace and build confidence for
-                life on the road.
+                Learn to drive in Sunderland and the surrounding areas with
+                friendly, family-run manual and automatic driving lessons
+                tailored to your pace.
               </Paragraph>
             </div>
           </div>
@@ -36,10 +36,10 @@ export function HeroSection() {
           <picture>
             <source
               media="(max-width: 768px)"
-              srcSet="/images/hero-mobile.png"
+              srcSet="/images/hero-mobile.webp"
             />
             <img
-              src="/images/hero_desktop.png"
+              src="/images/hero_desktop.webp"
               alt="Signals driving school cars"
             />
           </picture>

@@ -83,7 +83,7 @@ export function Form() {
       </div>
 
       <div>
-        <Button type="submit">Sumbit enquiry</Button>
+        <Button type="submit">Submit enquiry</Button>
       </div>
     </form>
   );

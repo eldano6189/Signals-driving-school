@@ -23,7 +23,7 @@ export default function About() {
           to: "/contact",
         }}
         imgProps={{
-          src: "/images/instructorImg.png",
+          src: "/images/instructorImg.webp",
           alt: "Signals driving school at work",
         }}
       />

@@ -7,7 +7,7 @@ import { MapContainer, TileLayer, CircleMarker, Popup } from "react-leaflet";
 
 import { locations } from "../../../data/screens/locations";
 
-export default function Map() {
+export function Map() {
   const { selectedLocation } = useContext(ContextProvider);
 
   return (

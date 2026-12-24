@@ -5,37 +5,35 @@
 .inner {
   display: flex;
   flex-direction: column;
-  gap: 1rem;
+  gap: 2rem;
   padding-block: clamp(3rem, 8vh, 5rem);
-
   margin-bottom: 1rem;
 }
 
-.inner div {
+.header h1 {
+  color: var(--font-clr-invert-main);
+}
+
+.title {
   display: flex;
   align-items: center;
   gap: 0.5rem;
 }
 
-.inner div svg {
-  height: 1rem;
-  width: auto;
-}
-
-.inner div svg path {
-  fill: var(--brand-clr-secondary);
-}
-
-.inner div p {
-  position: relative;
+.title > p {
   color: var(--brand-clr-secondary);
   text-transform: uppercase;
 }
 
-.inner > h1 {
-  color: var(--font-clr-invert-main);
+.title svg {
+  height: 1rem;
+  width: auto;
 }
 
-.inner > p {
+.title svg path {
+  fill: var(--brand-clr-secondary);
+}
+
+.para > p {
   color: var(--font-clr-invert-secondary);
 }

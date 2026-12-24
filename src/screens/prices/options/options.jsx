@@ -1,12 +1,11 @@
 import styles from "./options.module.css";
 import { useContext } from "react";
 import { ContextProvider } from "../../../context/context";
-import { Stripes } from "../../../assets/graphics/stripes";
 import { Container } from "../../../components/layout/container/container";
+import { SectionHeader } from "../../../components/layout/section-header/sectionHeader";
 import { Button } from "../../../components/ui/button/button";
 import {
   Caption,
-  Header,
   Paragraph,
   Subheader,
 } from "../../../components/ui/typography/typography";
@@ -18,13 +17,10 @@ export function Options() {
     <section className={styles.container}>
       <Container className={styles.inner}>
         <div className={styles.container__content}>
-          <div className={styles.preheader}>
-            <Stripes />
-            <Caption>Lesson options</Caption>
-          </div>
-          <div className={styles.header}>
-            <Header>Choose your tuition.</Header>
-          </div>
+          <SectionHeader
+            preHeader={"Lesson options"}
+            header={"Choose your tuition."}
+          />
         </div>
 
         <ul className={styles.container__cards}>

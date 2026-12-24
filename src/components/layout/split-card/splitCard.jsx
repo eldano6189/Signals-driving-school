@@ -3,7 +3,8 @@ import { Container } from "../container/container";
 import { Stripes } from "../../../assets/graphics/stripes";
 import { CircleTick } from "../../../assets/icons/circleTick";
 import { Button } from "../../ui/button/button";
-import { Caption, Paragraph, Header } from "../../ui/typography/typography";
+import { SectionHeader } from "../section-header/sectionHeader";
+import { Paragraph } from "../../ui/typography/typography";
 
 export function SplitCard({
   fill = "var(--bkgrd-clr-main)",
@@ -20,13 +21,8 @@ export function SplitCard({
     <section className={styles.container} style={{ background: fill }}>
       <Container className={styles.inner}>
         <div className={styles.container__content}>
-          <div className={styles.preheader}>
-            <Stripes />
-            <Caption>{preHeader}</Caption>
-          </div>
-          <div className={styles.header}>
-            <Header>{header}</Header>
-          </div>
+          <SectionHeader preHeader={preHeader} header={header} />
+
           <div className={styles.paragraphs}>
             {paragraphs &&
               paragraphs.map((para, i) => (

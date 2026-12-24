@@ -9,26 +9,6 @@
   padding-block: 2rem;
 }
 
-.preheader {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-
-.preheader svg {
-  height: 0.5rem;
-  width: auto;
-}
-
-.preheader svg path {
-  fill: var(--brand-clr-secondary);
-}
-
-.preheader p {
-  text-transform: uppercase;
-  color: var(--font-clr-secondary);
-}
-
 .container__grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));

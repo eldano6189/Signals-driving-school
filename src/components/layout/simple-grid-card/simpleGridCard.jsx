@@ -1,26 +1,13 @@
 import styles from "./simpleGridCard.module.css";
 import { Container } from "../container/container";
-import { Stripes } from "../../../assets/graphics/stripes";
-import {
-  Caption,
-  Header,
-  Subheader,
-  Paragraph,
-} from "../../ui/typography/typography";
+import { SectionHeader } from "../section-header/sectionHeader";
+import { Subheader, Paragraph } from "../../ui/typography/typography";
 
 export function SimpleGridCard({ preheader, header, items }) {
   return (
     <section className={styles.container}>
       <Container className={styles.inner}>
-        <div>
-          <div className={styles.preheader}>
-            <Stripes />
-            <Caption>{preheader}</Caption>
-          </div>
-          <div className={styles.header}>
-            <Header>{header}</Header>
-          </div>
-        </div>
+        <SectionHeader preHeader={preheader} header={header} />
 
         <ul className={styles.container__grid}>
           {items &&

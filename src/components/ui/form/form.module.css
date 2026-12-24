@@ -50,6 +50,12 @@
   font-size: var(--font-size-caption);
 }
 
+.container__driving {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
 @media (max-width: 450px) {
   .container__client {
     display: grid;

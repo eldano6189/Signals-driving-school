@@ -7,12 +7,17 @@ export function PageHeader({ page, title, sentence }) {
   return (
     <section className={styles.container}>
       <Container className={styles.inner}>
-        <div>
-          <Stripes />
-          <Caption>{page}</Caption>
+        <div className={styles.header}>
+          <div className={styles.title}>
+            <Stripes />
+            <Caption>{page}</Caption>
+          </div>
+          <Hero>{title}</Hero>
         </div>
-        <Hero>{title}</Hero>
-        <Paragraph>{sentence}</Paragraph>
+
+        <div className={styles.para}>
+          <Paragraph>{sentence}</Paragraph>
+        </div>
       </Container>
     </section>
   );

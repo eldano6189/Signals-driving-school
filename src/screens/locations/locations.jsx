@@ -5,13 +5,10 @@ import { PageHeader } from "../../components/layout/page-header/pageHeader";
 import { Stripes } from "../../assets/graphics/stripes";
 import { Button } from "../../components/ui/button/button";
 import { locations } from "../../data/screens/locations";
+import { SectionHeader } from "../../components/layout/section-header/sectionHeader";
 import { Container } from "../../components/layout/container/container";
-import {
-  Header,
-  Paragraph,
-  Caption,
-} from "../../components/ui/typography/typography";
-import Map from "../../components/ui/map/map";
+import { Paragraph, Caption } from "../../components/ui/typography/typography";
+import { Map } from "../../components/ui/map/map";
 
 export default function Locations() {
   const { selectedLocation, setSelectedLocation } = useContext(ContextProvider);
@@ -26,14 +23,10 @@ export default function Locations() {
 
       <Container className={styles.inner}>
         <div className={styles.container__content}>
-          <div className={styles.preheader}>
-            <Stripes />
-            <Caption>Where we teach</Caption>
-          </div>
-
-          <div className={styles.header}>
-            <Header>Find your area.</Header>
-          </div>
+          <SectionHeader
+            preHeader={"Where we teach"}
+            header={"Find your area."}
+          />
 
           <div className={styles.paragraphs}>
             <Paragraph>

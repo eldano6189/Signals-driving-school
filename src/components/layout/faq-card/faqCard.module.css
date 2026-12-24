@@ -1,14 +1,17 @@
+.container {
+  padding-block: 4rem;
+}
+
 .inner {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 1rem;
+  gap: 2rem;
 }
 
 .container__content {
   display: flex;
   flex-direction: column;
   gap: 2rem;
-  padding-block: 2rem;
 }
 
 .paragraphs {
@@ -34,8 +37,4 @@
 
 .points li p {
   font-weight: var(--font-weight-semibold);
-}
-
-.container__questions {
-  padding-block: 2rem;
 }

@@ -1,12 +1,12 @@
 .container {
   background: var(--bkgrd-clr-secondary);
+  padding-block: 4rem;
 }
 
 .inner {
   display: flex;
   flex-direction: column;
   gap: 2rem;
-  padding-block: 2rem;
 }
 
 .container__grid {

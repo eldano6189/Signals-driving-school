@@ -3,10 +3,12 @@ import { SplitCard } from "../../components/layout/split-card/splitCard";
 import { SimpleGridCard } from "../../components/layout/simple-grid-card/simpleGridCard";
 import { FaqCard } from "../../components/layout/faq-card/faqCard";
 import { faq } from "../../data/screens/faq";
+import { HeroSection } from "./hero/hero";
 
 export default function Home() {
   return (
     <div className={styles.container}>
+      <HeroSection />
       <SplitCard
         preHeader={"The signals difference"}
         header={"Good drivers start with good support."}

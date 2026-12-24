@@ -1,6 +1,5 @@
 import styles from "./about.module.css";
 import { PageHeader } from "../../components/layout/page-header/pageHeader";
-import { Team } from "./team/team";
 import { SplitCard } from "../../components/layout/split-card/splitCard";
 import { SimpleGridCard } from "../../components/layout/simple-grid-card/simpleGridCard";
 
@@ -24,7 +23,7 @@ export default function About() {
           to: "/contact",
         }}
         imgProps={{
-          src: "/images/placeholder.jpg",
+          src: "/images/instructorImg.png",
           alt: "Signals driving school at work",
         }}
       />
@@ -49,7 +48,6 @@ export default function About() {
           },
         ]}
       />
-      <Team />
     </div>
   );
 }

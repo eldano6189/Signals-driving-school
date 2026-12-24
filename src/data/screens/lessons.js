@@ -45,6 +45,6 @@ export const lessons = [
       "Individual plan agreed with your instructor",
     ],
     buttonLabel: "Enquire about intensive lessons",
-    img: "/images/placeholder.jpg",
+    img: "/images/intensiveImg.png",
   },
 ];

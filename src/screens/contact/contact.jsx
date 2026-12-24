@@ -8,7 +8,7 @@ export default function Contact() {
     <div className={styles.container}>
       <PageHeader
         page="contact & booking"
-        title="Lets get you driving."
+        title="Let's get you driving."
         sentence="Tell us a little about yourself and what you are looking for. We will help you find the right lesson option."
       />
       <SplitCard
@@ -20,7 +20,7 @@ export default function Contact() {
         points={[
           "Manual and automatic lessons",
           "Intensive driving courses",
-          "Block bookings and eligible blue light discouts",
+          "Block bookings and eligible Blue Light discounts",
           "Lessons across Sunderland and surrounding areas",
         ]}
         btnLabel={"Read our FAQs"}

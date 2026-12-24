@@ -42,7 +42,7 @@ export function Footer() {
               </div>
               <Caption>
                 Professional, friendly driving tuition. Helping learners across
-                Sunderland and surrounding areas build confidence fo the road
+                Sunderland and surrounding areas build confidence for the road
                 ahead.
               </Caption>
             </li>

@@ -46,7 +46,7 @@ export default function Home() {
           {
             itemHeader: "Get test-ready",
             paragraph:
-              "Work with your instructor to develop the consistency and confidence you need for your practicle test.",
+              "Work with your instructor to develop the consistency and confidence you need for your practical test.",
           },
         ]}
       />

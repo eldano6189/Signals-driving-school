@@ -1,0 +1,72 @@
+.container {
+  background: var(--bkgrd-clr-dark-main);
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1rem;
+  padding-block: 2rem;
+}
+
+.container__content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.container__content h2 {
+  color: var(--font-clr-invert-main);
+}
+
+.container__content p {
+  color: var(--font-clr-invert-secondary);
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+}
+
+.buttons li {
+  padding: 1em;
+  text-align: left;
+  border: none;
+  outline: none;
+  background: var(--bkgrd-clr-dark-main);
+  border: 1px solid var(--font-clr-invert-secondary);
+  font-size: var(--font-size-caption);
+  font-weight: var(--font-weight-medium);
+  color: var(--font-clr-invert-secondary);
+}
+
+.container__map {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  pointer-events: none;
+}
+
+.map {
+  position: relative;
+  width: min(100%, 40rem);
+  aspect-ratio: 3 / 2;
+}
+
+.map > svg {
+  position: absolute;
+  height: auto;
+  width: 20%;
+}
+
+.map > svg path {
+  fill: var(--brand-clr-secondary);
+}
+
+.map > div {
+  width: 100%;
+  height: 100%;
+  clip-path: polygon(30% 0%, 100% 0%, 70% 100%, 0% 100%);
+  background: var(--bkgrd-clr-secondary);
+}

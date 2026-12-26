@@ -5,6 +5,7 @@ import { FaqCard } from "../../components/layout/faq-card/faqCard";
 import { faq } from "../../data/screens/faq";
 import { HeroSection } from "./hero/hero";
 import { Learn } from "./learn/learn";
+import { Locations } from "./locations/locations";
 
 export default function Home() {
   return (
@@ -31,6 +32,7 @@ export default function Home() {
           alt: "Driving instructor reviewing a lesson plan with a learner beside a blue Vauxhall Corsa",
         }}
       />
+      <Locations />
 
       <SimpleGridCard
         preheader={"Ready when you are"}

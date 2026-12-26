@@ -3,9 +3,12 @@ import { Container } from "../container/container";
 import { SectionHeader } from "../section-header/sectionHeader";
 import { Subheader, Paragraph } from "../../ui/typography/typography";
 
-export function SimpleGridCard({ preheader, header, items }) {
+export function SimpleGridCard({ preheader, header, items, dark }) {
   return (
-    <section className={styles.container}>
+    <section
+      className={styles.container}
+      style={{ background: dark && "var(--bkgrd-clr-secondary)" }}
+    >
       <Container className={styles.inner}>
         <SectionHeader preHeader={preheader} header={header} />
 

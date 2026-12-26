@@ -1,5 +1,6 @@
 .container {
   padding-block: 4rem;
+  background: var(--bkgrd-clr-main);
 }
 
 .inner {

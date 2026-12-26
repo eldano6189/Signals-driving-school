@@ -7,7 +7,7 @@ import { SectionHeader } from "../section-header/sectionHeader";
 import { Paragraph } from "../../ui/typography/typography";
 
 export function SplitCard({
-  fill = "var(--bkgrd-clr-main)",
+  dark,
   preHeader,
   header,
   paragraphs,
@@ -18,7 +18,10 @@ export function SplitCard({
   imgProps,
 }) {
   return (
-    <section className={styles.container} style={{ background: fill }}>
+    <section
+      className={styles.container}
+      style={{ background: dark && "var(--bkgrd-clr-secondary)" }}
+    >
       <Container className={styles.inner}>
         <div className={styles.container__content}>
           <SectionHeader preHeader={preHeader} header={header} />

@@ -4,12 +4,15 @@ import { SimpleGridCard } from "../../components/layout/simple-grid-card/simpleG
 import { FaqCard } from "../../components/layout/faq-card/faqCard";
 import { faq } from "../../data/screens/faq";
 import { HeroSection } from "./hero/hero";
+import { Learn } from "./learn/learn";
 
 export default function Home() {
   return (
     <div className={styles.container}>
       <HeroSection />
+      <Learn />
       <SplitCard
+        dark
         preHeader={"The signals difference"}
         header={"Good drivers start with good support."}
         paragraphs={[

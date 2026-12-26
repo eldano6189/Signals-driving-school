@@ -17,7 +17,7 @@ export default function Lessons() {
       />
       {lessons.map((lesson, i) => (
         <SplitCard
-          fill={i % 2 && "var(--bkgrd-clr-secondary)"}
+          dark={i % 2 && true}
           key={i}
           preHeader={lesson.preHeader}
           header={lesson.header}

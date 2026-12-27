@@ -1,5 +1,5 @@
 import styles from "./form.module.css";
-import { useContext } from "react";
+import { useContext, useState } from "react";
 import { ContextProvider } from "../../../context/context";
 import { locations } from "../../../data/screens/locations";
 import { lessons } from "../../../data/screens/lessons";
@@ -7,20 +7,56 @@ import { Caption, Subheader } from "../typography/typography";
 import { Button } from "../button/button";
 
 export function Form() {
+  const [status, setStatus] = useState("idle");
   const { selectedLocation, selectedLesson } = useContext(ContextProvider);
 
-  const onSubmit = (e) => {
+  const onSubmit = async (e) => {
     e.preventDefault();
-    alert("Submitted");
+
+    const form = e.currentTarget;
+    const formData = new FormData(form);
+
+    setStatus("submitting");
+
+    try {
+      const response = await fetch("/", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/x-www-form-urlencoded",
+        },
+        body: new URLSearchParams(formData).toString(),
+      });
+
+      if (!response.ok) {
+        throw new Error("Submission failed");
+      }
+
+      setStatus("success");
+      form.reset();
+    } catch {
+      setStatus("error");
+    }
   };
 
   return (
-    <form className={styles.form} onSubmit={(e) => onSubmit(e)}>
+    <form
+      className={styles.form}
+      name="lesson-enquiry"
+      method="POST"
+      onSubmit={onSubmit}
+    >
+      <input type="hidden" name="form-name" value="lesson-enquiry" />
+
+      <div hidden>
+        <input name="bot-field" autoComplete="off" />
+      </div>
+
       <Subheader>Lesson enquiry</Subheader>
       <div className={styles.container__client}>
         <div className={styles.item}>
           <Caption>Full name</Caption>
           <input
+            required
             type="text"
             name="fullname"
             id="fullname"
@@ -30,6 +66,7 @@ export function Form() {
         <div className={styles.item}>
           <Caption>Email address</Caption>
           <input
+            required
             type="email"
             name="email"
             id="email"
@@ -48,6 +85,7 @@ export function Form() {
         <div className={styles.item}>
           <Caption>Your area</Caption>
           <select
+            required
             name="location"
             id="location"
             defaultValue={selectedLocation || ""}
@@ -64,7 +102,12 @@ export function Form() {
       <div className={styles.container__driving}>
         <div className={styles.item}>
           <Caption>Lesson type</Caption>
-          <select name="lesson" id="lesson" defaultValue={selectedLesson || ""}>
+          <select
+            name="lesson"
+            id="lesson"
+            defaultValue={selectedLesson || ""}
+            required
+          >
             {lessons.map((lesson) => (
               <option value={lesson.lesson} key={lesson.lesson}>
                 {lesson.lesson}
@@ -83,7 +126,21 @@ export function Form() {
       </div>
 
       <div>
-        <Button type="submit">Submit enquiry</Button>
+        <Button type="submit" disabled={status === "submitting"}>
+          {status === "submitting" ? "Submitting..." : "Submit enquiry"}
+        </Button>
+
+        <div aria-live="polite">
+          {status === "success" && (
+            <Caption>
+              Thank you! Your enquiry has been submitted successfully.
+            </Caption>
+          )}
+
+          {status === "error" && (
+            <Caption>Unable to submit your enquiry. Please try again.</Caption>
+          )}
+        </div>
       </div>
     </form>
   );

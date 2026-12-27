@@ -4,8 +4,8 @@ export const companyConfig = {
   domain: "https://www.signalsdrivingschool.co.uk",
   contact: {
     email: "",
-    phone: "",
-    whatsApp: "https://wa.me/447833252948",
+    phone: "07359778206",
+    whatsApp: "https://wa.me/447359778206",
   },
   branding: {
     logo: "",

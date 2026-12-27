@@ -5,6 +5,7 @@ import { Header } from "./header/header";
 import { Footer } from "./footer/footer";
 import { MobileNav } from "./mobile-nav/mobileNav";
 import { motion, AnimatePresence, useReducedMotion } from "motion/react";
+import { WhatsApp } from "../components/ui/whatsApp/whatsApp";
 
 export function Layout() {
   const location = useLocation();
@@ -41,6 +42,7 @@ export function Layout() {
         </motion.main>
       </AnimatePresence>
       <Footer />
+      <WhatsApp />
     </div>
   );
 }

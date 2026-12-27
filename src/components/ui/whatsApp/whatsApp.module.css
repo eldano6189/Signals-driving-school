@@ -1,0 +1,41 @@
+.container {
+  position: fixed;
+  display: flex;
+  bottom: 0;
+  right: 0;
+  width: 3rem;
+  height: 3rem;
+  margin: 1rem;
+  border-radius: 50%;
+  background: var(--bkgrd-clr-dark-main);
+  box-shadow: 0.25rem 0.25rem 1rem rgba(41, 41, 41, 0.498);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.container a {
+  position: relative;
+  flex: 1;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.container a svg:first-of-type {
+  position: absolute;
+  width: 80%;
+  height: auto;
+}
+
+.container a svg:first-of-type path {
+  fill: var(--brand-clr-main);
+}
+
+.container a svg:last-of-type {
+  position: absolute;
+  width: 60%;
+  height: auto;
+}
+
+.container a svg:last-of-type path {
+  fill: var(--font-clr-invert-main);
+}

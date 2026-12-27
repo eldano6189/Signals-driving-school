@@ -9,6 +9,7 @@ import { SectionHeader } from "../../components/layout/section-header/sectionHea
 import { Container } from "../../components/layout/container/container";
 import { Paragraph, Caption } from "../../components/ui/typography/typography";
 import { Map } from "../../components/ui/map/map";
+import { BrandContainer } from "../../components/layout/brand-container/brandContainer";
 
 export default function Locations() {
   const { selectedLocation, setSelectedLocation } = useContext(ContextProvider);
@@ -58,12 +59,9 @@ export default function Locations() {
         </div>
 
         <div className={styles.container__map}>
-          <div className={styles.map}>
-            <Stripes />
-            <div>
-              <Map />
-            </div>
-          </div>
+          <BrandContainer>
+            <Map />
+          </BrandContainer>
         </div>
       </Container>
     </div>

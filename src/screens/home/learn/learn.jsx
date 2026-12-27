@@ -2,6 +2,7 @@ import styles from "./learn.module.css";
 import { Container } from "../../../components/layout/container/container";
 import { SectionHeader } from "../../../components/layout/section-header/sectionHeader";
 import { Button } from "../../../components/ui/button/button";
+import { BrandContainer } from "../../../components/layout/brand-container/brandContainer";
 import {
   Paragraph,
   Subheader,
@@ -21,12 +22,12 @@ export function Learn() {
 
         <ul className={styles.container__cards}>
           <li className={styles.card}>
-            <div>
+            <BrandContainer>
               <img
                 src="/images/manualImg.webp"
                 alt="Manual gear stick to make card more obvious for learner drivers."
               />
-            </div>
+            </BrandContainer>
             <div>
               <Subheader>Manual driving lessons</Subheader>
               <Paragraph>
@@ -39,12 +40,12 @@ export function Learn() {
             </div>
           </li>
           <li className={styles.card}>
-            <div>
+            <BrandContainer>
               <img
                 src="/images/autoImg.webp"
                 alt="Automatic gear stick to make card more obvious for learner drivers."
               />
-            </div>
+            </BrandContainer>
             <div>
               <Subheader>Automatic driving lessons</Subheader>
               <Paragraph>
@@ -57,12 +58,12 @@ export function Learn() {
             </div>
           </li>
           <li className={styles.card}>
-            <div>
+            <BrandContainer>
               <img
                 src="/images/intensiveImg.webp"
                 alt="Intensive instructor course to make card more obvious for learner drivers."
               />
-            </div>
+            </BrandContainer>
             <div>
               <Subheader>Intensive driving courses</Subheader>
               <Paragraph>

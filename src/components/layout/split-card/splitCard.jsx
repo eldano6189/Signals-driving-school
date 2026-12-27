@@ -5,6 +5,7 @@ import { CircleTick } from "../../../assets/icons/circleTick";
 import { Button } from "../../ui/button/button";
 import { SectionHeader } from "../section-header/sectionHeader";
 import { Paragraph } from "../../ui/typography/typography";
+import { BrandContainer } from "../brand-container/brandContainer";
 
 export function SplitCard({
   dark,
@@ -48,12 +49,9 @@ export function SplitCard({
 
         <div className={styles.container__visual}>
           {imgProps ? (
-            <div className={styles.visual}>
-              <Stripes />
-              <div className={styles.skew}>
-                <img {...imgProps} />
-              </div>
-            </div>
+            <BrandContainer>
+              <img {...imgProps} />
+            </BrandContainer>
           ) : (
             children
           )}

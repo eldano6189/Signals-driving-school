@@ -45,33 +45,3 @@
   align-items: center;
   justify-content: flex-end;
 }
-
-.visual {
-  position: relative;
-  width: min(100%, 40rem);
-  aspect-ratio: 3 / 2;
-}
-
-.visual svg {
-  position: absolute;
-  height: auto;
-  width: 20%;
-}
-
-.visual svg path {
-  fill: var(--brand-clr-secondary);
-}
-
-.skew {
-  width: 100%;
-  height: 100%;
-  clip-path: polygon(30% 0%, 100% 0%, 70% 100%, 0% 100%);
-  overflow: hidden;
-  background: var(--font-clr-secondary);
-}
-
-.skew img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}

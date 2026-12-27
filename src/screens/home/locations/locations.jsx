@@ -1,11 +1,8 @@
 import styles from "./locations.module.css";
 import { SectionHeader } from "../../../components/layout/section-header/sectionHeader";
-import {
-  Paragraph,
-  Caption,
-} from "../../../components/ui/typography/typography";
+import { Paragraph } from "../../../components/ui/typography/typography";
 import { Container } from "../../../components/layout/container/container";
-import { Stripes } from "../../../assets/graphics/stripes";
+import { BrandContainer } from "../../../components/layout/brand-container/brandContainer";
 import { Button } from "../../../components/ui/button/button";
 import { locations } from "../../../data/screens/locations";
 import { Map } from "../../../components/ui/map/map";
@@ -40,12 +37,9 @@ export function Locations() {
         </div>
 
         <div className={styles.container__map}>
-          <div className={styles.map}>
-            <Stripes />
-            <div>
-              <Map />
-            </div>
-          </div>
+          <BrandContainer>
+            <Map />
+          </BrandContainer>
         </div>
       </Container>
     </div>

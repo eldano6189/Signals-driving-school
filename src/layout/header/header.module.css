@@ -26,6 +26,7 @@
 
 .nav {
   background: var(--bkgrd-clr-main);
+  border-bottom: 1px solid var(--border-clr-main);
 }
 
 .nav__inner {
@@ -65,6 +66,10 @@
 }
 
 @media (max-width: 700px) {
+  .ribbon__inner p:last-of-type {
+    display: none;
+  }
+
   .container__links {
     display: none;
   }

@@ -41,6 +41,7 @@
 
 .activeLocation {
   background: var(--brand-clr-secondary) !important;
+  font-weight: var(--font-weight-bold) !important;
 }
 
 .link {

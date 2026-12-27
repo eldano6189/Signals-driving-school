@@ -1,5 +1,5 @@
 .container {
-  background: #1b1b1b;
+  background: var(--bkgrd-clr-dark-main);
 }
 
 .inner {
@@ -63,7 +63,12 @@
   inset: 0;
   width: 100%;
   height: 100%;
-  background: linear-gradient(90deg, #1b1b1b, #1b1b1b00, #1b1b1b);
+  background: linear-gradient(
+    90deg,
+    var(--bkgrd-clr-dark-main),
+    #1b1b1b00,
+    var(--bkgrd-clr-dark-main)
+  );
 }
 
 .container__img img {

@@ -28,6 +28,7 @@ export default function About() {
         }}
       />
       <SimpleGridCard
+        dark
         preheader={"What matters to us"}
         header={"Our approach."}
         items={[

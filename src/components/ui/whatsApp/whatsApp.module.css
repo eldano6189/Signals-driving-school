@@ -8,6 +8,7 @@
   margin: 1rem;
   border-radius: 50%;
   background: var(--bkgrd-clr-dark-main);
+  border: 2px solid var(--border-clr-main);
   box-shadow: 0.25rem 0.25rem 1rem rgba(41, 41, 41, 0.498);
   -webkit-tap-highlight-color: transparent;
 }

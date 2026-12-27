@@ -3,7 +3,7 @@ export const companyConfig = {
   shortName: "Signals",
   domain: "https://www.signalsdrivingschool.co.uk",
   contact: {
-    email: "",
+    email: "info@signalsdrivingschool.co.uk",
     phone: "07359778206",
     whatsApp: "https://wa.me/447359778206",
   },

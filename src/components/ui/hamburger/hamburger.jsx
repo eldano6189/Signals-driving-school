@@ -11,6 +11,7 @@ export function Hamburger() {
         className={styles.stripes}
         onClick={() => setNavOpen(!navOpen)}
         aria-expanded={navOpen}
+        aria-label={navOpen ? "Close menu" : "Open menu"}
       >
         <div
           className={

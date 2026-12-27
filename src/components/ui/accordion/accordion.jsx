@@ -10,12 +10,13 @@ export function Accordion({ data }) {
     <div className={styles.container} id={data.id}>
       {data.questions.map((item, i) => {
         const isOpen = openIndex === i;
+        const panelId = `${id}-${i}`;
 
         return (
           <div className={styles.accordion} key={i}>
             <button
               onClick={() => setOpenIndex(isOpen ? null : i)}
-              aria-controls={id}
+              aria-controls={panelId}
               aria-expanded={isOpen}
             >
               <Caption>{item.question}</Caption>
@@ -29,7 +30,7 @@ export function Accordion({ data }) {
                 />
               </div>
             </button>
-            <div className={styles.tray} id={id} hidden={!isOpen}>
+            <div className={styles.tray} id={panelId} hidden={!isOpen}>
               <Caption>{item.answer}</Caption>
             </div>
           </div>

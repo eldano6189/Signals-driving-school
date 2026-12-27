@@ -1,6 +1,6 @@
 import styles from "./header.module.css";
 import { NavLink, useLocation } from "react-router";
-import { routes } from "../../data/routes";
+import { routesConfig } from "../../data/routes.config";
 import { Logo } from "../../assets/graphics/logo";
 import { Container } from "../../components/layout/container/container";
 import { Button } from "../../components/ui/button/button";
@@ -26,9 +26,9 @@ export function Header() {
           </div>
 
           <ul className={styles.container__links}>
-            {routes.pages.map((route) => {
+            {routesConfig.map((route) => {
               return (
-                route.navigation && (
+                route.header && (
                   <li
                     key={route.path}
                     className={

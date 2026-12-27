@@ -1,5 +1,5 @@
 import styles from "./footer.module.css";
-import { routes } from "../../data/routes";
+import { routesConfig } from "../../data/routes.config";
 import { Container } from "../../components/layout/container/container";
 import { Button } from "../../components/ui/button/button";
 import {
@@ -50,9 +50,9 @@ export function Footer() {
             <li className={styles.nav__grid}>
               <Caption>Explore {companyConfig.shortName}</Caption>
               <ul>
-                {routes.pages.map(
+                {routesConfig.map(
                   (route) =>
-                    route.navigation && (
+                    route.footer && (
                       <li key={route.path}>
                         <NavLink to={route.path}>{route.label}</NavLink>
                       </li>

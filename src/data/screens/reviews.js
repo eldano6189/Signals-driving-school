@@ -1,41 +1,41 @@
 export const reviews = [
   {
-    name: "Sam Smith",
+    name: "Alisha",
     stars: 4,
     testType: "Manual",
-    img: "/images/supportImg.webp",
+    img: "/reviews/alisha_yates.jfif",
     review:
       "Top man Ross cheers for everything highly recommended to anyone looking to drive like",
   },
   {
-    name: "Sam Smith",
+    name: "Sharon",
     stars: 5,
-    testType: "Manual",
-    img: "/images/autoImg.webp",
+    testType: "Automatic",
+    img: "/reviews/sharon.jfif",
     review:
       "Top man Ross cheers for everything highly recommended to anyone looking to drive like",
   },
   {
-    name: "Sam Smith",
+    name: "Jake",
     stars: 3,
     testType: "Manual",
-    img: "/images/autoImg.webp",
+    img: "/reviews/jake.jfif",
     review:
       "Top man Ross cheers for everything highly recommended to anyone looking to drive like",
   },
   {
-    name: "Sam Smith",
+    name: "Yuliya",
     stars: 4,
     testType: "Automatic",
-    img: "/images/autoImg.webp",
+    img: "/reviews/yuliya.jfif",
     review:
       "Top man Ross cheers for everything highly recommended to anyone looking to drive like",
   },
   {
-    name: "Sam Smith",
+    name: "Ted",
     stars: 4,
-    testType: "Automatic",
-    img: "/images/autoImg.webp",
+    testType: "Manual",
+    img: "/reviews/ted.jfif",
     review:
       "Top man Ross cheers for everything highly recommended to anyone looking to drive like",
   },

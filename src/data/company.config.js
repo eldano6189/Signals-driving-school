@@ -9,8 +9,8 @@ export const companyConfig = {
   },
   branding: {
     logo: "",
-    favicon: "",
-    shareImg: "",
+    favicon: "/favicon.svg",
+    shareImg: "/images/hero_desktop.webp",
   },
   socials: {
     facebook: "https://www.facebook.com/signalsdrivingschool",

@@ -6,6 +6,7 @@ import { faq } from "../../data/screens/faq";
 import { HeroSection } from "./hero/hero";
 import { Learn } from "./learn/learn";
 import { Locations } from "./locations/locations";
+import { Reviews } from "./reviews/reviews";
 
 export default function Home() {
   return (
@@ -55,6 +56,7 @@ export default function Home() {
           },
         ]}
       />
+      <Reviews />
 
       <FaqCard
         preHeader={"Frequently asked questions"}

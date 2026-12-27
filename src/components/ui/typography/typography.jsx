@@ -5,9 +5,13 @@ export function Hero({
   as: Tag = "h1",
   className = "",
   variant = "main",
+  ...props
 }) {
   return (
-    <Tag className={`${styles.hero} ${styles[variant]} ${className}`}>
+    <Tag
+      className={`${styles.hero} ${styles[variant]} ${className}`}
+      {...props}
+    >
       {children}
     </Tag>
   );
@@ -18,9 +22,13 @@ export function Header({
   as: Tag = "h2",
   className = "",
   variant = "main",
+  ...props
 }) {
   return (
-    <Tag className={`${styles.header} ${styles[variant]} ${className}`}>
+    <Tag
+      className={`${styles.header} ${styles[variant]} ${className}`}
+      {...props}
+    >
       {children}
     </Tag>
   );
@@ -31,9 +39,13 @@ export function Subheader({
   as: Tag = "h3",
   className = "",
   variant = "main",
+  ...props
 }) {
   return (
-    <Tag className={`${styles.subheader} ${styles[variant]} ${className}`}>
+    <Tag
+      className={`${styles.subheader} ${styles[variant]} ${className}`}
+      {...props}
+    >
       {children}
     </Tag>
   );
@@ -44,9 +56,13 @@ export function Paragraph({
   as: Tag = "p",
   className = "",
   variant = "main",
+  ...props
 }) {
   return (
-    <Tag className={`${styles.paragraph} ${styles[variant]} ${className}`}>
+    <Tag
+      className={`${styles.paragraph} ${styles[variant]} ${className}`}
+      {...props}
+    >
       {children}
     </Tag>
   );
@@ -57,9 +73,13 @@ export function Caption({
   as: Tag = "p",
   className = "",
   variant = "main",
+  ...props
 }) {
   return (
-    <Tag className={`${styles.caption} ${styles[variant]} ${className}`}>
+    <Tag
+      className={`${styles.caption} ${styles[variant]} ${className}`}
+      {...props}
+    >
       {children}
     </Tag>
   );

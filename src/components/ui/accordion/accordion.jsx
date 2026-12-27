@@ -1,9 +1,10 @@
 import styles from "./accordion.module.css";
-import { useState } from "react";
+import { useState, useId } from "react";
 import { Caption } from "../typography/typography";
 
 export function Accordion({ data }) {
   const [openIndex, setOpenIndex] = useState(null);
+  const id = useId();
 
   return (
     <div className={styles.container} id={data.id}>
@@ -12,7 +13,11 @@ export function Accordion({ data }) {
 
         return (
           <div className={styles.accordion} key={i}>
-            <button onClick={() => setOpenIndex(isOpen ? null : i)}>
+            <button
+              onClick={() => setOpenIndex(isOpen ? null : i)}
+              aria-controls={id}
+              aria-expanded={isOpen}
+            >
               <Caption>{item.question}</Caption>
               <div className={styles.chevron}>
                 <div
@@ -24,11 +29,9 @@ export function Accordion({ data }) {
                 />
               </div>
             </button>
-            {isOpen && (
-              <div className={styles.tray}>
-                <Caption>{item.answer}</Caption>
-              </div>
-            )}
+            <div className={styles.tray} id={id} hidden={!isOpen}>
+              <Caption>{item.answer}</Caption>
+            </div>
           </div>
         );
       })}

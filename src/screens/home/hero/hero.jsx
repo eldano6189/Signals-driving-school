@@ -41,6 +41,7 @@ export function HeroSection() {
             <img
               src="/images/hero_desktop.webp"
               alt="Signals driving school cars"
+              fetchPriority="high"
             />
           </picture>
         </div>

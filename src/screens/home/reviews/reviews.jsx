@@ -76,6 +76,8 @@ export function Reviews() {
                   key={currentReview}
                   src={reviews[currentReview].img}
                   alt="Student with passed certificate looking happy"
+                  loading="lazy"
+                  decoding="async"
                 />
               </BrandContainer>
             </div>

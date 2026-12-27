@@ -54,7 +54,9 @@ export function Form() {
       <Subheader>Lesson enquiry</Subheader>
       <div className={styles.container__client}>
         <div className={styles.item}>
-          <Caption>Full name</Caption>
+          <label htmlFor="fullname">
+            <Caption>Full name</Caption>
+          </label>
           <input
             required
             type="text"
@@ -64,7 +66,9 @@ export function Form() {
           />
         </div>
         <div className={styles.item}>
-          <Caption>Email address</Caption>
+          <label htmlFor="email">
+            <Caption>Email address</Caption>
+          </label>
           <input
             required
             type="email"
@@ -74,7 +78,9 @@ export function Form() {
           />
         </div>
         <div className={styles.item}>
-          <Caption>Phone number</Caption>
+          <label htmlFor="phone">
+            <Caption>Phone number</Caption>
+          </label>
           <input
             type="tel"
             name="phone"
@@ -83,7 +89,9 @@ export function Form() {
           />
         </div>
         <div className={styles.item}>
-          <Caption>Your area</Caption>
+          <label htmlFor="location">
+            <Caption>Your area</Caption>
+          </label>
           <select
             required
             name="location"
@@ -101,7 +109,9 @@ export function Form() {
 
       <div className={styles.container__driving}>
         <div className={styles.item}>
-          <Caption>Lesson type</Caption>
+          <label htmlFor="lesson">
+            <Caption>Lesson type</Caption>
+          </label>
           <select
             name="lesson"
             id="lesson"
@@ -116,7 +126,9 @@ export function Form() {
           </select>
         </div>
         <div className={styles.item}>
-          <Caption>Availability and questions</Caption>
+          <label htmlFor="comments">
+            <Caption>Availability and questions</Caption>
+          </label>
           <textarea
             name="comments"
             id="comments"

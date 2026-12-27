@@ -7,7 +7,11 @@ export function Hamburger() {
 
   return (
     <div className={styles.container}>
-      <button className={styles.stripes} onClick={() => setNavOpen(!navOpen)}>
+      <button
+        className={styles.stripes}
+        onClick={() => setNavOpen(!navOpen)}
+        aria-expanded={navOpen}
+      >
         <div
           className={
             navOpen ? `${styles.stripe} ${styles.active}` : styles.stripe

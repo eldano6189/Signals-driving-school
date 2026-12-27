@@ -1,5 +1,6 @@
 export const companyConfig = {
   name: "Signals Driving School",
+  shortName: "Signals",
   domain: "https://www.signalsdrivingschool.co.uk",
   contact: {
     email: "",
@@ -22,10 +23,10 @@ export const companyConfig = {
     city: "",
     county: "",
     postcode: "",
-    country: "",
+    country: "United Kingdom",
   },
   reviews: {
     googlePlaceId: "",
-    googleReviewUrl: "",
+    googleReviewUrl: "https://support.google.com/googleshopping/answer/9370999",
   },
 };

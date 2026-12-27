@@ -9,6 +9,7 @@ import {
 } from "../../components/ui/typography/typography";
 import { Logo } from "../../assets/graphics/logo";
 import { NavLink } from "react-router";
+import { companyConfig } from "../../data/company.config";
 
 export function Footer() {
   const date = new Date();
@@ -38,7 +39,7 @@ export function Footer() {
             <li className={styles.logo__grid}>
               <div>
                 <Logo />
-                <Paragraph>{routes.companyName}</Paragraph>
+                <Paragraph>{companyConfig.name}</Paragraph>
               </div>
               <Caption>
                 Professional, friendly driving tuition. Helping learners across
@@ -47,7 +48,7 @@ export function Footer() {
               </Caption>
             </li>
             <li className={styles.nav__grid}>
-              <Caption>Explore Signals</Caption>
+              <Caption>Explore {companyConfig.shortName}</Caption>
               <ul>
                 {routes.pages.map(
                   (route) =>
@@ -80,7 +81,7 @@ export function Footer() {
 
           <div className={styles.container__copywrite}>
             <Caption>
-              © {year} {routes.companyName}
+              © {year} {companyConfig.name}
             </Caption>
             <Caption>
               Family-run. Veteran-owned. Based in the North East.

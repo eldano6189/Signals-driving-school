@@ -7,6 +7,7 @@ import { HeroSection } from "./hero/hero";
 import { Learn } from "./learn/learn";
 import { Locations } from "./locations/locations";
 import { Reviews } from "./reviews/reviews";
+import { companyConfig } from "../../data/company.config";
 
 export default function Home() {
   return (
@@ -18,7 +19,7 @@ export default function Home() {
         preHeader={"The signals difference"}
         header={"Good drivers start with good support."}
         paragraphs={[
-          "Founded by two British Army veterans, Signals is a family-run driving school built on patience, professionalism and genuine support.",
+          `Founded by two British Army veterans, ${companyConfig.shortName} is a family-run driving school built on patience, professionalism and genuine support.`,
           "From your first time behind the wheel to the day of your test, we focus on building the skills and confidence you need to drive independently.",
         ]}
         points={[

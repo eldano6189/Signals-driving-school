@@ -1,5 +1,6 @@
 import styles from "./reviews.module.css";
 import { useEffect, useState } from "react";
+import { companyConfig } from "../../../data/company.config";
 import { reviews } from "../../../data/screens/reviews";
 import { Container } from "../../../components/layout/container/container";
 import { Button } from "../../../components/ui/button/button";
@@ -60,7 +61,13 @@ export function Reviews() {
                 </div>
               </div>
               <div className={styles.container__button}>
-                <Button to={"/contact"}>Read all Google reviews</Button>
+                <Button
+                  href={companyConfig.reviews.googleReviewUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Read all Google reviews
+                </Button>
               </div>
             </div>
             <div className={styles.container__student}>

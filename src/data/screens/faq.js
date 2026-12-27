@@ -1,3 +1,5 @@
+import { companyConfig } from "../company.config";
+
 export const faq = [
   {
     title: "Getting started with lessons",
@@ -21,8 +23,7 @@ export const faq = [
       },
       {
         question: "How do I book my first driving lesson?",
-        answer:
-          "Simply contact Signals through our website, Facebook page or by telephone. Let us know whether you're looking for manual or automatic lessons, where you're based and your availability, and we'll help you get started.",
+        answer: `Simply contact ${companyConfig.shortName} through our website, Facebook page or by telephone. Let us know whether you're looking for manual or automatic lessons, where you're based and your availability, and we'll help you get started.`,
       },
       {
         question: "How long is a driving lesson?",
@@ -37,7 +38,7 @@ export const faq = [
     id: "lessons",
     questions: [
       {
-        question: "Do Signals offer both manual and automatic lessons?",
+        question: `Do ${companyConfig.shortName} offer both manual and automatic lessons?`,
         answer:
           "Yes! We offer both manual and automatic driving lessons, giving you the flexibility to choose whichever suits you best.",
       },
@@ -65,8 +66,7 @@ export const faq = [
     questions: [
       {
         question: "Do you offer intensive driving courses?",
-        answer:
-          "Yes! Signals offers intensive driving courses for both manual and automatic learners. These are ideal for people looking to work towards their licence within a shorter timeframe. Get in touch to discuss your experience, availability and requirements.",
+        answer: `Yes! ${companyConfig.shortName} offers intensive driving courses for both manual and automatic learners. These are ideal for people looking to work towards their licence within a shorter timeframe. Get in touch to discuss your experience, availability and requirements.`,
       },
       {
         question: "Do you offer block bookings?",
@@ -124,18 +124,17 @@ export const faq = [
   },
 
   {
-    title: "Learning with Signals",
+    title: `Learning with ${companyConfig.shortName}`,
     id: "learning",
     questions: [
       {
-        question: "What areas do Signals Driving School cover?",
+        question: `What areas do ${companyConfig.shortName} Driving School cover?`,
         answer:
           "We provide driving lessons across our local service areas. Get in touch with your location and we'll confirm whether we have an instructor available in your area.",
       },
       {
         question: "Are your instructors experienced?",
-        answer:
-          "Our team is committed to providing professional, supportive tuition. Signals was founded by two British Army veterans and has grown into a family-run driving school with both manual and automatic instruction.",
+        answer: `Our team is committed to providing professional, supportive tuition. ${companyConfig.shortName} was founded by two British Army veterans and has grown into a family-run driving school with both manual and automatic instruction.`,
       },
       {
         question: "I'm nervous about driving. Can you help?",
@@ -149,9 +148,8 @@ export const faq = [
           "This would need to be discussed with your instructor beforehand. Any additional passenger would need to be agreed in advance and must not interfere with the lesson.",
       },
       {
-        question: "What makes Signals Driving School different?",
-        answer:
-          "Signals is a family-run, veteran-owned driving school built around providing friendly, supportive and professional driving tuition. We offer manual and automatic lessons, intensive courses and a team dedicated to helping learners achieve their driving goals.",
+        question: `What makes ${companyConfig.shortName} Driving School different?`,
+        answer: `${companyConfig.shortName} is a family-run, veteran-owned driving school built around providing friendly, supportive and professional driving tuition. We offer manual and automatic lessons, intensive courses and a team dedicated to helping learners achieve their driving goals.`,
       },
     ],
   },
